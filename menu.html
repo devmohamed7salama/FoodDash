@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- start google font library  -->
+
+    <!-- end google font library  -->
+
+    <!-- BOOTSTRAB -->
+    <link rel="stylesheet" href="style/bootstrap.min.css">
+
+    <!-- MDB BOOTSTRAB -->
+    <!-- <link rel="stylesheet" href="style/mdb.min.css"> -->
+
+    <!-- fontawsem -->
+    <link rel="stylesheet" href="style/all.min.css">
+
+    <!-- animate -->
+    <link rel="stylesheet" href="style/animate.min.css">
+
+    <!-- wow  -->
+    <link rel="stylesheet" href="style/wow.min.css">
+
+    <!-- style -->
+    <link rel="stylesheet" href="style/style.css">
+
+</head>
+
+<body>
+
+
+
+
+
+    <!-- start nav bar -->
+    <nav class="frist-header py-3 bg-light d-flex justify-content-center align-items-center">
+
+        <div class="frist-header-content w-75  d-flex justify-content-between align-items-center">
+
+            <a href="index.html"> <img class="nav-img" src="img/Frame 19.png" alt=""> </a>
+
+            <!-- Mobile controls (hamburger + theme toggle + small cart) -->
+            <!-- Small Cart Icon with Badge (Mobile) -->
+            <div class="cartIcon position-relative mx-2 d-md-none d-block">
+                <a href="cart.html">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="badge badge-danger position-absolute">2</span>
+                </a>
+            </div>
+            <div class="d-lg-none d-flex align-items-center gap-2">
+                <button id="themmode-mobile" class="theme-toggle-btn-mobile-nav" title="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mobileNav"
+                    aria-controls="mobileNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="nav-links d-none d-lg-flex align-items-center" id="navbarNav">
+                <a href="index.html" class="px-3 py-2 font-weight-bold rounded transition-nav-link dec ">Home</a>
+                <a href="menu.html"
+                    class="px-3 py-2 font-weight-bold rounded transition-nav-link dec  link-active">Menu</a>
+                <a href="contact.html" class="px-3 py-2 font-weight-bold rounded transition-nav-link dec   ">Contact
+                    Us</a>
+                <a href="login.html" class="px-3 py-2 font-weight-bold rounded transition-nav-link dec  ">Log
+                    In</a>
+
+                <!-- Small Cart Icon with Badge (Desktop) -->
+                <div class="cartIcon position-relative ml-3">
+                    <a href="cart.html">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge badge-danger position-absolute">2</span>
+                    </a>
+                </div>
+
+                <button id="themmode" class="theme-toggle-btn ml-3" title="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+
+            </div>
+
+
+
+        </div>
+    </nav>
+
+    <!-- Mobile navigation menu -->
+    <div class="mobile-nav d-lg-none bg-light collapse" id="mobileNav">
+        <div class="mobile-nav-links d-flex flex-column align-items-center py-3">
+            <a href="index.html" class="mobile-nav-link py-3 font-weight-bold link   ">Home</a>
+            <a href="menu.html" class="mobile-nav-link py-3 font-weight-bold link-active ">Menu</a>
+            <a href="contact.html" class="mobile-nav-link py-3 font-weight-bold ">Contact Us</a>
+            <a href="login.html" class="mobile-nav-link py-3 font-weight-bold">Log In</a>
+        </div>
+    </div>
+
+    <!-- end nav home  -->
+
+    <!-- start search section  -->
+
+    <section class="menu-search-section py-5 ">
+        <div class="container">
+            <!-- Search Bar with Icon -->
+            <div class="row justify-content-center mb-4">
+                <div class="col-md-8">
+                    <form class="position-relative">
+                        <input type="text" class="form-control form-control-lg pr-5" placeholder="Search menu items...">
+                        <span class="position-absolute"
+                            style="top: 50%; right: 20px; transform: translateY(-50%); color: #aaa;">
+                            <i class="fas fa-search fa-lg"></i>
+                        </span>
+                    </form>
+                </div>
+            </div>
+            <!-- Filter Buttons By Category -->
+            <div class="row justify-content-center">
+                <div class="col-md-10 d-flex flex-wrap justify-content-center gap-2">
+                    <button type="button" class="btn btn-outline-primary mx-2 mb-2 filter-btn"
+                        data-category="Breakfast">Breakfast</button>
+                    <button type="button" class="btn btn-outline-primary mx-2 mb-2 filter-btn"
+                        data-category="Lunch">Lunch</button>
+                    <button type="button" class="btn btn-outline-primary mx-2 mb-2 filter-btn"
+                        data-category="Dinner">Dinner</button>
+                    <button type="button" class="btn btn-outline-primary mx-2 mb-2 filter-btn"
+                        data-category="Snack">Snack</button>
+                    <button type="button" class="btn btn-outline-primary mx-2 mb-2 filter-btn"
+                        data-category="Dessert">Dessert</button>
+                    <button type="button" class="btn btn-outline-primary mx-2 mb-2 filter-btn"
+                        data-category="Appetizer">Appetizer</button>
+                    <button type="button" class="btn btn-outline-primary mx-2 mb-2 filter-btn"
+                        data-category="Beverage">Beverage</button>
+                    <button type="button" class="btn btn-outline-primary mx-2 mb-2 filter-btn"
+                        data-category="Side Dish">Side Dish</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- end search section  -->
+
+
+
+
+    <!-- start allmenu section -->
+
+    <section class="allmenu mt-5">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-12 ">
+                    <h1 class="header-text text-center font-weight-bolder"> Our <span> All </span>Dishes</h1>
+                    <div class="l-ul mx-auto mt-3"></div>
+                </div>
+
+                <!-- ========= -->
+                <!--   cards   -->
+                <!--   cards   -->
+                <!--   cards   -->
+                <!-- ========= -->
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 p-3 col-md-6 my-3   text-center">
+
+                    <div class="menucard p-4  text-center">
+                        <img src="img/1.webp" class="w-100 mb-1 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 mb-2 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <div class="allmenu-rating my-1 ">
+                            <span class="stars ">★★★★★</span>
+                            <span class="rating-text">(100)</span>
+                        </div>
+                        <h3 class="mb-2">$15.40</h3>
+
+                        <div class="menucounter d-flex my-2 justify-content-center align-items-center">
+                            <button>-</button>
+                            <h4 class="w-25 pt-1">00</h4>
+                            <button>+</button>
+                        </div>
+                        <button class="addtocart mt-2">ADD TO CART</button>
+                    </div>
+                </div>
+
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- end allmenu section -->
+
+
+
+
+    <!-- start footer section  -->
+
+    <footer class="footer-section">
+        <div class="footer-divider"></div>
+        <div class="container py-5">
+            <div class="row">
+                <!-- Branding and Social Media Column -->
+                <div class="col-lg-3 col-md-6 col-6 mb-4 mb-lg-0">
+                    <div class="footer-brand">
+                        <a href="index.html"> <img class="footer-img mb-3 w-100" src="img/Frame 19.png" alt=""></a>
+
+                        <p class="footer-copyright">Food Dash ©2023 All Rights Reserved</p>
+                        <p class="footer-developer">By - Piyush Prajapat</p>
+                    </div>
+                    <div class="footer-social mt-4">
+                        <h5 class="footer-heading">Follow Us On</h5>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Links Column -->
+                <div class="col-lg-3 col-md-6 col-6 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">Menu</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">Offers</a></li>
+                        <li><a href="#">Service</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Information Links Column -->
+                <div class="col-lg-3 col-md-6 col-6 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">Information</h5>
+                    <ul class="footer-links">
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="#">Quality</a></li>
+                        <li><a href="#">Make A Choice</a></li>
+                        <li><a href="#">Fast Delivery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Information Column -->
+                <div class="col-lg-3 col-6 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">Contact</h5>
+                    <ul class="footer-contact">
+                        <li>+20 101698 1295</li>
+                        <li><a href="#">Explore</a></li>
+                        <li>Info@Fooddash.com</li>
+                        <li>12, Aga, Mansoura</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- end footer section  -->
+
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top-btn" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- jquery -->
+    <script src="js/jquery.slim.min.js"></script>
+    <!-- popper -->
+    <script src="js/popper.min.js"></script>
+    <!-- bootstrab -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- mdb bootstrab -->
+    <script src="js/mdb.min.js"></script>
+    <!-- fontawsome -->
+    <script src="js/all.min.js"></script>
+    <!-- wow animation -->
+    <script src="js/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+    <!-- main -->
+    <script src="js/main.js"></script>
+
+
+
+
+
+</body>
+
+</html>

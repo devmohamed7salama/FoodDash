@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- start google font library  -->
+
+    <!-- end google font library  -->
+
+    <!-- BOOTSTRAB -->
+    <link rel="stylesheet" href="style/bootstrap.min.css">
+
+    <!-- MDB BOOTSTRAB -->
+    <!-- <link rel="stylesheet" href="style/mdb.min.css"> -->
+
+    <!-- fontawsem -->
+    <link rel="stylesheet" href="style/all.min.css">
+
+    <!-- animate -->
+    <link rel="stylesheet" href="style/animate.min.css">
+
+    <!-- wow  -->
+    <link rel="stylesheet" href="style/wow.min.css">
+
+    <!-- style -->
+    <link rel="stylesheet" href="style/style.css">
+
+</head>
+
+<body>
+
+
+
+
+
+    <!-- start nav bar -->
+    <nav class="frist-header py-3 bg-light d-flex justify-content-center align-items-center">
+
+        <div class="frist-header-content w-75  d-flex justify-content-between align-items-center">
+
+            <a href="index.html"> <img class="nav-img" src="img/Frame 19.png" alt=""> </a>
+
+            <!-- Mobile controls (hamburger + theme toggle + small cart) -->
+            <!-- Small Cart Icon with Badge (Mobile) -->
+            <div class="cartIcon position-relative mx-2 d-md-none d-block">
+                <a href="cart.html">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="badge badge-danger position-absolute">2</span>
+                </a>
+            </div>
+            <div class="d-lg-none d-flex align-items-center gap-2">
+                <button id="themmode-mobile" class="theme-toggle-btn-mobile-nav" title="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mobileNav"
+                    aria-controls="mobileNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <!-- links  -->
+            <div class="nav-links d-none d-lg-flex align-items-center" id="navbarNav">
+                <a href="index.html"
+                    class="px-3 py-2 font-weight-bold rounded transition-nav-link dec link-active ">Home</a>
+                <a href="menu.html" class="px-3 py-2 font-weight-bold rounded transition-nav-link dec">Menu</a>
+                <a href="contact.html" class="px-3 py-2 font-weight-bold rounded transition-nav-link dec   ">Contact
+                    Us</a>
+                <a href="login.html" class="px-3 py-2 font-weight-bold rounded transition-nav-link dec  ">Log
+                    In</a>
+
+                <!-- Small Cart Icon with Badge (Desktop) -->
+                <div class="cartIcon position-relative ml-3">
+                    <a href="cart.html">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge badge-danger position-absolute">2</span>
+                    </a>
+                </div>
+
+                <button id="themmode" class="theme-toggle-btn ml-3" title="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+
+            </div>
+
+
+
+        </div>
+    </nav>
+
+    <!-- Mobile navigation menu -->
+    <div class="mobile-nav d-lg-none bg-light collapse" id="mobileNav">
+        <div class="mobile-nav-links d-flex flex-column align-items-center py-3">
+            <a href="index.html" class="mobile-nav-link py-3 font-weight-bold link  link-active  ">Home</a>
+            <a href="menu.html" class="mobile-nav-link py-3 font-weight-bold  ">Menu</a>
+            <a href="contact.html" class="mobile-nav-link py-3 font-weight-bold ">Contact Us</a>
+            <a href="login.html" class="mobile-nav-link py-3 font-weight-bold ">Log In</a>
+        </div>
+    </div>
+
+    <!-- end nav home  -->
+
+
+
+
+
+    <!-- start header homee  -->
+
+
+    <header class="header-home px-lg-5">
+        <div class="container-fluid  p-5">
+            <div class="row">
+                <div class="col-12 d-block d-lg-none">
+                    <img class="w-100 mb-5" src="img/Food.png" alt="">
+                </div>
+                <div class="col-lg-6 d-flex flex-column justify-content-center">
+                    <h1 class="header-text text-lg-left text-center font-weight-bolder"><span> Quick </span> and <span>
+                            Tasty <br class="d-lg-block d-none" />
+                            Food Delivered </span> with <span> a <br class="d-mlg-block d-none">
+                            Dash of </span> Speed</h1>
+                    <div class="header-btn my-4">
+
+                        <a href="#" class="btn text-center w-50">Order Now</a>
+                        <a href="#" class="btn text-center w-50">Our Menu</a>
+
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block">
+                    <img class="w-75 d-block ml-auto" src="img/Food.png" alt="">
+                </div>
+            </div>
+            <!-- <div class="col-md-12 d-none d-lg-none d-md-block">
+                <img class="w-100" src="img/Food.png" alt="">
+            </div> -->
+        </div>
+        </div>
+
+
+
+
+    </header>
+
+
+    <section class="w-100">
+
+        <div class="container  w-100 header-info">
+            <div class="row">
+
+                <div class="col-lg-4 px-1 text-lg-left text-center  d-lg-block d-flex justify-content-center  ">
+                    <div class="px-1 d-flex align-items-center">
+                        <img class="mr-md-3" src="img/fast-delivery 1.png" alt="">
+                        <div class="p-2">
+                            <h2>Fast Delivery</h2>
+                            <p class="pl-1">Promise To Deliver <br class="d-md-block d-none" /> Within 30 Mins</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 px-1 text-lg-left text-center  d-lg-block d-flex justify-content-center">
+                    <div class="px-1 d-flex align-items-center">
+                        <img class="mr-md-3 h-75" src="img/fresh (1) 1.png" alt="">
+                        <div class="p-2">
+                            <h2>Fresh Food</h2>
+                            <p class="pl-1">Your Food Will Be Delivered <br class="d-md-block d-none" /> 100% Fresh To
+                                Your Home. </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 text-lg-left text-center px-1 d-lg-block d-flex justify-content-center">
+                    <div class="px-1 d-flex align-items-center">
+                        <img class="mr-md-3" src="img/box 1.png" alt="">
+                        <div class="p-2">
+                            <h2>Free Delivery</h2>
+                            <p class="pl-1">Your Food Delivery Is <br class="d-md-block d-none" /> Free. No
+                                Cost Just Order</p>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- end header homee  -->
+
+
+
+
+
+    <!-- start best section  -->
+
+    <section class="best-section mt-5 pt-3 px-1">
+        <div class="container ">
+            <div class="row">
+
+                <div class="col-lg-5">
+                    <h1 class="header-text text-lg-left text-center font-weight-bolder"> Our<span> Best Seller dishes
+                        </span>this week </h1>
+                </div>
+
+                <div class="col-lg-2"></div>
+
+                <div class="col-lg-5 d-lg-flex align-items-center">
+                    <p class=" my-lg-0  my-4 text-lg-left text-center ">It’s Not Just About Bringing You Good Food From
+                        Restaurants, We Deliver You Experience</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="container mt-lg-4 mt-2">
+            <div class="row">
+
+                <div class="col-sm-4 p-4 product-card  my-2">
+
+                    <div class="p-3 text-center">
+
+                        <img src="/img/1.webp" class="productImg w-100 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <a class="mt-2 d-block btn" href="">Order Now &#8619;</a>
+                    </div>
+
+                </div>
+
+                <div class="col-sm-4 p-4 product-card my-2">
+
+                    <div class="p-3 text-center">
+
+                        <img src="/img/1.webp" class="productImg w-100 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <a class="mt-2 d-block btn" href="">Order Now &#8619;</a>
+                    </div>
+
+                </div>
+
+                <div class="col-sm-4 p-4 product-card my-2">
+
+                    <div class="p-3 text-center">
+
+                        <img src="/img/1.webp" class="productImg w-100 rounded-circle" alt="">
+                        <h4 class="product-title mt-4 pt-2">
+                            Classic Margherita Pizza
+                        </h4>
+                        <a class="mt-2 d-block btn" href="">Order Now &#8619;</a>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+    </section>
+
+    <!-- end best section  -->
+
+
+
+
+
+    <!-- start scrolling text bar -->
+
+    <section class="scrolling-text-bar">
+        <div class="scrolling-text-wrapper">
+            <div class="scrolling-text">
+                <span class="scrolling-word">Margherita</span>
+                <span class="scrolling-word">Pepperoni</span>
+                <span class="scrolling-word">Cheese</span>
+                <span class="scrolling-word">Mushroom</span>
+                <span class="scrolling-word">Dash</span>
+                <span class="scrolling-word">Vegetarian</span>
+                <span class="scrolling-word">Veggie</span>
+                <span class="scrolling-word">Supreme</span>
+                <span class="scrolling-word">Mango </span>
+                <span class="scrolling-word">Chocolate </span>
+                <span class="scrolling-word">Cheese</span>
+                <span class="scrolling-word">Mushroom</span>
+                <span class="scrolling-word">Hawaiian</span>
+                <span class="scrolling-word"> pasta</span>
+                <span class="scrolling-word">Veggie</span>
+                <span class="scrolling-word">Dash</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- end scrolling text bar -->
+
+
+
+
+    <!-- sart regular menu section  -->
+
+    <section class="r-menu my-5">
+        <div class="container ">
+            <div class="row">
+
+                <div class="col-lg-6">
+                    <h1 class="header-text text-lg-left text-center font-weight-bolder"> Our<span> Regular
+                        </span>Menu </h1>
+                    <p class="mt-3 text-lg-left text-center">There Are Our Regular Menus.
+                        You Can Order Anything You Like. </p>
+                </div>
+
+                <div class="col-lg-1"></div>
+
+                <div class="col-lg-5 d-lg-flex justify-content-end align-items-center">
+                    <a href="menu.html" class=" my-lg-0  my-4 text-lg-left text-center btn ">See All</a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="container mt-5 pt-1">
+            <div class="row">
+
+                <div class="col-md-4  my-lg-4 mb-md-0 mb-4 p-3">
+                    <div class="r-menu-card">
+                        <div class="r-menu-card-img">
+                            <img src="/img/1.webp" class="r-menuimg" alt="Pizza">
+                        </div>
+                        <div class="r-menu-card-content">
+                            <span class="r-menu-category">Italian Pizza</span>
+                            <h4 class="r-menu-title">Classic Margherita Pizza</h4>
+                            <div class="r-menu-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">(100)</span>
+                            </div>
+                            <div class="r-menu-price">$12.99</div>
+                            <a href="#" class="r-menu-btn">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4  my-lg-4  mb-md-0 mb-4 p-3">
+                    <div class="r-menu-card">
+                        <div class="r-menu-card-img">
+                            <img src="/img/1.webp" class="r-menuimg" alt="Pizza">
+                        </div>
+                        <div class="r-menu-card-content">
+                            <span class="r-menu-category">Italian Pizza</span>
+                            <h4 class="r-menu-title">Pepperoni Supreme</h4>
+                            <div class="r-menu-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">(85)</span>
+                            </div>
+                            <div class="r-menu-price">$14.99</div>
+                            <a href="#" class="r-menu-btn">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 my-lg-4 mb-md-0 mb-4 p-3">
+                    <div class="r-menu-card">
+                        <div class="r-menu-card-img">
+                            <img src="/img/1.webp" class="r-menuimg" alt="Pizza">
+                        </div>
+                        <div class="r-menu-card-content">
+                            <span class="r-menu-category">Italian Pizza</span>
+                            <h4 class="r-menu-title">Hawaiian Delight</h4>
+                            <div class="r-menu-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-text">(120)</span>
+                            </div>
+                            <div class="r-menu-price">$13.99</div>
+                            <a href="#" class="r-menu-btn">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4  my-lg-4 mb-md-0 mb-4 p-3">
+                    <div class="r-menu-card">
+                        <div class="r-menu-card-img">
+                            <img src="/img/1.webp" class="r-menuimg" alt="Pizza">
+                        </div>
+                        <div class="r-menu-card-content">
+                            <span class="r-menu-category">Italian Pizza</span>
+                            <h4 class="r-menu-title">Classic Margherita Pizza</h4>
+                            <div class="r-menu-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">(100)</span>
+                            </div>
+                            <div class="r-menu-price">$12.99</div>
+                            <a href="#" class="r-menu-btn">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4  my-lg-4  mb-md-0 mb-4 p-3">
+                    <div class="r-menu-card">
+                        <div class="r-menu-card-img">
+                            <img src="/img/1.webp" class="r-menuimg" alt="Pizza">
+                        </div>
+                        <div class="r-menu-card-content">
+                            <span class="r-menu-category">Italian Pizza</span>
+                            <h4 class="r-menu-title">Pepperoni Supreme</h4>
+                            <div class="r-menu-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-text">(85)</span>
+                            </div>
+                            <div class="r-menu-price">$14.99</div>
+                            <a href="#" class="r-menu-btn">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 my-lg-4 mb-md-0 mb-4 p-3">
+                    <div class="r-menu-card">
+                        <div class="r-menu-card-img">
+                            <img src="/img/1.webp" class="r-menuimg" alt="Pizza">
+                        </div>
+                        <div class="r-menu-card-content">
+                            <span class="r-menu-category">Italian Pizza</span>
+                            <h4 class="r-menu-title">Hawaiian Delight</h4>
+                            <div class="r-menu-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-text">(120)</span>
+                            </div>
+                            <div class="r-menu-price">$13.99</div>
+                            <a href="#" class="r-menu-btn">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- end  regular menu section  -->
+
+
+
+
+    <!-- start location section  -->
+
+    <section class="best-section mt-5 pt-3 px-1">
+        <div class="container ">
+            <div class="row">
+
+                <div class="col-12 text-center">
+                    <h1 class="header-text text-center font-weight-bolder mb-3"> Quick<span> Location
+                        </span> </h1>
+                    <div class="l-ul mx-auto "></div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col-12">
+                    <div class="location-map-wrapper">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13688.09564429708!2d31.312324012841795!3d30.94189670000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f7983b22bbb6e5%3A0x401dbd88b82430a8!2zUGxhemEgUGl6emHYqNmK2KrYstinINio2YTYp9iy2Kc!5e0!3m2!1sar!2seg!4v1767454825859!5m2!1sar!2seg"
+                            class="location-map" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- end  location section  -->
+
+
+
+
+    <!-- start footer section  -->
+
+    <footer class="footer-section">
+        <div class="footer-divider"></div>
+        <div class="container py-5">
+            <div class="row">
+                <!-- Branding and Social Media Column -->
+                <div class="col-lg-3 col-md-6 col-6 mb-4 mb-lg-0">
+                    <div class="footer-brand">
+                        <a href="index.html"> <img class="footer-img mb-3 w-100" src="img/Frame 19.png" alt=""></a>
+                        <p class="footer-copyright">Food Dash ©2023 All Rights Reserved</p>
+                        <p class="footer-developer">By - Piyush Prajapat</p>
+                    </div>
+                    <div class="footer-social mt-4">
+                        <h5 class="footer-heading">Follow Us On</h5>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Links Column -->
+                <div class="col-lg-3 col-md-6 col-6 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">Menu</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">Offers</a></li>
+                        <li><a href="#">Service</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Information Links Column -->
+                <div class="col-lg-3 col-md-6 col-6 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">Information</h5>
+                    <ul class="footer-links">
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="#">Quality</a></li>
+                        <li><a href="#">Make A Choice</a></li>
+                        <li><a href="#">Fast Delivery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Information Column -->
+                <div class="col-lg-3 col-6 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">Contact</h5>
+                    <ul class="footer-contact">
+                        <li>+20 101698 1295</li>
+                        <li><a href="#">Explore</a></li>
+                        <li>Info@Fooddash.com</li>
+                        <li>12, Aga, Mansoura</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- end footer section  -->
+
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top-btn" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- jquery -->
+    <script src="js/jquery.slim.min.js"></script>
+    <!-- popper -->
+    <script src="js/popper.min.js"></script>
+    <!-- bootstrab -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- mdb bootstrab -->
+    <script src="js/mdb.min.js"></script>
+    <!-- fontawsome -->
+    <script src="js/all.min.js"></script>
+    <!-- wow animation -->
+    <script src="js/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+    <!-- main -->
+    <script src="js/main.js"></script>
+
+
+
+
+
+</body>
+
+</html>

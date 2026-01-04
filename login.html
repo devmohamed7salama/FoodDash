@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- start google font library  -->
+
+    <!-- end google font library  -->
+
+    <!-- BOOTSTRAB -->
+    <link rel="stylesheet" href="style/bootstrap.min.css">
+
+    <!-- MDB BOOTSTRAB -->
+    <!-- <link rel="stylesheet" href="style/mdb.min.css"> -->
+
+    <!-- fontawsem -->
+    <link rel="stylesheet" href="style/all.min.css">
+
+    <!-- animate -->
+    <link rel="stylesheet" href="style/animate.min.css">
+
+    <!-- wow  -->
+    <link rel="stylesheet" href="style/wow.min.css">
+
+    <!-- style -->
+    <link rel="stylesheet" href="style/style.css">
+
+</head>
+
+<body>
+
+
+
+
+
+    <!-- start nav bar -->
+    <nav class="frist-header py-3 bg-light d-flex justify-content-center align-items-center">
+
+        <div class="frist-header-content w-75  d-flex justify-content-between align-items-center">
+
+            <a href="index.html"> <img class="nav-img" src="img/Frame 19.png" alt=""> </a>
+
+            <!-- Mobile controls (hamburger + theme toggle + small cart) -->
+            <!-- Small Cart Icon with Badge (Mobile) -->
+            <div class="cartIcon position-relative mx-2 d-md-none d-block">
+                <a href="cart.html">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="badge badge-danger position-absolute">2</span>
+                </a>
+            </div>
+            <div class="d-lg-none d-flex align-items-center gap-2">
+                <button id="themmode-mobile" class="theme-toggle-btn-mobile-nav" title="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mobileNav"
+                    aria-controls="mobileNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="nav-links d-none d-lg-flex align-items-center" id="navbarNav">
+                <a href="index.html" class="px-3 py-2 font-weight-bold rounded transition-nav-link dec ">Home</a>
+                <a href="menu.html" class="px-3 py-2 font-weight-bold rounded transition-nav-link dec">Menu</a>
+                <a href="contact.html" class="px-3 py-2 font-weight-bold rounded transition-nav-link dec ">Contact
+                    Us</a>
+                <a href="login.html"
+                    class="px-3 py-2 font-weight-bold rounded transition-nav-link dec  link-active ">Log
+                    In</a>
+
+                <!-- Small Cart Icon with Badge (Desktop) -->
+                <div class="cartIcon position-relative ml-3">
+                    <a href="cart.html">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge badge-danger position-absolute">2</span>
+                    </a>
+                </div>
+
+                <button id="themmode" class="theme-toggle-btn ml-3" title="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+
+            </div>
+
+
+
+        </div>
+    </nav>
+
+    <!-- Mobile navigation menu -->
+    <div class="mobile-nav d-lg-none bg-light collapse" id="mobileNav">
+        <div class="mobile-nav-links d-flex flex-column align-items-center py-3">
+            <a href="index.html" class="mobile-nav-link py-3 font-weight-bold link   ">Home</a>
+            <a href="menu.html" class="mobile-nav-link py-3 font-weight-bold  ">Menu</a>
+            <a href="contact.html" class="mobile-nav-link py-3 font-weight-bold  ">Contact Us</a>
+            <a href="login.html" class="mobile-nav-link py-3 font-weight-bold  link-active  ">Log In</a>
+        </div>
+    </div>
+
+    <!-- end nav home  -->
+
+
+
+    <!-- start login section  -->
+
+    <section class="">
+        <div class="container my-5">
+            <div class="row">
+
+                <div class="col-12">
+
+                    <div class="c-us w-100 mb-5 pb-4">
+                        <h2 class="login-heading font-weight-bolder text-center">LogIn to your <span class="account">
+                                Account</span>
+                        </h2>
+                    </div>
+
+                </div>
+
+                <div class="col-12  my-2 ">
+
+                    <div class="contact-content p-3 pt-5 w-100 h-100 ">
+
+                        <h3>Login <span class="account"> Form</span></h3>
+                        <div class="l-ul mx-auto"></div>
+
+
+                        <form class="form d-flex flex-column" action="">
+                            <label class="pl-2 h5 loginLabel" for="">Enter your email :</label>
+                            <input class="form-control my-1" type="email" name="E-Mail"
+                                placeholder="hassan@example.com">
+
+                            <label class="pl-2 mt-4 h5 loginLabel" for="">Enter your Password :</label>
+                            <input class="form-control mt-1 mb-4" type="password" name="E-Mail"
+                                placeholder="**********">
+
+                            <a href="create.html" class="mt-1 btn-block btn create-new-acc-btn">Create new account</a>
+                            <input class="mt-1 mb-2" type="submit" value="Send">
+                        </form>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- end login section  -->
+
+
+
+
+
+    <!-- start footer section  -->
+
+    <footer class="footer-section">
+        <div class="footer-divider"></div>
+        <div class="container py-5">
+            <div class="row">
+                <!-- Branding and Social Media Column -->
+                <div class="col-lg-3 col-md-6 col-6 mb-4 mb-lg-0">
+                    <div class="footer-brand">
+                        <a href="index.html"> <img class="footer-img mb-3 w-100" src="img/Frame 19.png" alt=""></a>
+                        <p class="footer-copyright">Food Dash ©2023 All Rights Reserved</p>
+                        <p class="footer-developer">By - Piyush Prajapat</p>
+                    </div>
+                    <div class="footer-social mt-4">
+                        <h5 class="footer-heading">Follow Us On</h5>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Links Column -->
+                <div class="col-lg-3 col-md-6 col-6 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">Menu</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">Offers</a></li>
+                        <li><a href="#">Service</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Information Links Column -->
+                <div class="col-lg-3 col-md-6 col-6 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">Information</h5>
+                    <ul class="footer-links">
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="#">Quality</a></li>
+                        <li><a href="#">Make A Choice</a></li>
+                        <li><a href="#">Fast Delivery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Information Column -->
+                <div class="col-lg-3 col-6 col-md-6 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">Contact</h5>
+                    <ul class="footer-contact">
+                        <li>+20 101698 1295</li>
+                        <li><a href="#">Explore</a></li>
+                        <li>Info@Fooddash.com</li>
+                        <li>12, Aga, Mansoura</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- end footer section  -->
+
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top-btn" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- jquery -->
+    <script src="js/jquery.slim.min.js"></script>
+    <!-- popper -->
+    <script src="js/popper.min.js"></script>
+    <!-- bootstrab -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- mdb bootstrab -->
+    <script src="js/mdb.min.js"></script>
+    <!-- fontawsome -->
+    <script src="js/all.min.js"></script>
+    <!-- wow animation -->
+    <script src="js/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+    <!-- main -->
+    <script src="js/main.js"></script>
+
+
+
+
+
+</body>
+
+</html>
